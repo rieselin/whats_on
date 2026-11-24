@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T15:39:08+00:00",
+ "updated": "2026-11-24T15:29:48+00:00",
  "venues": {
   "kmw-stadthaus": {
    "name": "KMW · Beim Stadthaus",
@@ -412,22 +412,20 @@
    "time": null
   },
   {
-   "type": "show",
-   "title": "alles ist gross",
-   "start": "2026-11-22",
-   "end": "2026-11-22",
-   "time": "17:30",
-   "venue": "kellertheater",
-   "url": "https://keller.theater/events/alles-ist-gross/",
-   "category": "theater",
-   "subtitle": "Eigenproduktion – Von Zsuzsa Bánk",
-   "status": "Ausverkauft"
+   "type": "exhibition",
+   "title": "Andri Pol – Poliversum",
+   "start": "2026-11-24",
+   "end": "2026-12-01",
+   "time": null,
+   "venue": "fotomuseum",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1088867/Andri-Pol-Poliversum.html",
+   "ongoing": true
   },
   {
    "type": "exhibition",
    "title": "Ausstellung: Zeitgenössische Kunst von Stelios Stylianou",
-   "start": "2026-11-23",
-   "end": "2026-11-30",
+   "start": "2026-11-24",
+   "end": "2026-12-01",
    "time": null,
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1217209/Ausstellung-Zeitgenoessische-Kunst-von-Stelios-Stylianou.html",
@@ -437,176 +435,18 @@
   {
    "type": "event",
    "title": "B.ARBIE in Not",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
    "time": null,
    "venue": "other",
    "url": "https://www.cityquest-games.de",
    "place": "Winterthur"
   },
   {
-   "type": "event",
-   "title": "Jutta Koether Charm",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": null,
-   "venue": "kmw-flora",
-   "url": "https://villaflora.ch/"
-  },
-  {
-   "type": "event",
-   "title": "Kerzenziehen",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": null,
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1241367/Kerzenziehen.html",
-   "place": "GZ Bahnhof Töss"
-  },
-  {
-   "type": "event",
-   "title": "Moderne Reloaded",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": null,
-   "venue": "kmw-stadthaus",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "Mona Hatoum",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": null,
-   "venue": "kmw-stadthaus",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "exhibition",
-   "title": "Rebecca Solari",
-   "start": "2026-11-23",
-   "end": "2026-11-30",
-   "time": null,
-   "venue": "oxyd",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1084797/Rebecca-Solari.html",
-   "ongoing": true
-  },
-  {
-   "type": "exhibition",
-   "title": "Spiegeleien",
-   "start": "2026-11-23",
-   "end": "2026-11-30",
-   "time": null,
-   "venue": "technorama",
-   "url": "https://www.coucoumagazin.ch/de/kalender/28313/Spiegeleien.html",
-   "ongoing": true
-  },
-  {
-   "type": "event",
-   "title": "Werkschau 2026",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": null,
-   "venue": "kmw-reinhart",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "Zu Tisch mit Pieter Claesz",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": null,
-   "venue": "kmw-reinhart",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "B.ARBIE in Not",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": "09:00",
-   "venue": "other",
-   "url": "https://www.cityquest-games.de",
-   "place": "Stadtkirche"
-  },
-  {
-   "type": "event",
-   "title": "Harry P.Otter und die Zauberprüfung",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": "09:00",
-   "venue": "other",
-   "url": "https://www.cityquest-games.de",
-   "place": "Stadtkirche"
-  },
-  {
-   "type": "event",
-   "title": "MeetByChance - Singles treffen «zufällig» Singles",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": "10:00",
-   "venue": "other",
-   "url": "https://waslauft.in/winterthur",
-   "place": "Altstadt"
-  },
-  {
-   "type": "show",
-   "title": "The Loneliest Man in Town",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": "18:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1249401/The-Loneliest-Man-in-Town.html",
-   "category": "film",
-   "place": "Kino Cameo"
-  },
-  {
-   "type": "show",
-   "title": "Tango-Tanzabend für alle Tango-Aficionadas und Aficionados",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": "19:00",
-   "venue": "theater-winterthur",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1236533/Tango-Tanzabend-fuer-alle-Tango-Aficionadas-und-Aficionados.html",
-   "category": "dance"
-  },
-  {
-   "type": "show",
-   "title": "Vlmv (UK)",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": "19:30",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1232967/Vlmv-UK.html",
-   "category": "music",
-   "place": "Portier"
-  },
-  {
-   "type": "show",
-   "title": "Tre ciotole (Drei Abschiede)",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "time": "20:15",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1232576/Tre-ciotole-Drei-Abschiede.html",
-   "category": "film",
-   "place": "Kino Cameo"
-  },
-  {
-   "type": "exhibition",
-   "title": "Andri Pol – Poliversum",
-   "start": "2026-11-24",
-   "end": "2026-11-29",
-   "time": null,
-   "venue": "fotomuseum",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1088867/Andri-Pol-Poliversum.html",
-   "ongoing": true
-  },
-  {
    "type": "exhibition",
    "title": "COALMINE – Ein Kulturbetrieb der Volkart Stiftung",
    "start": "2026-11-24",
-   "end": "2026-11-29",
+   "end": "2026-12-01",
    "time": null,
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1215524/COALMINE-Ein-Kulturbetrieb-der-Volkart-Stiftung.html",
@@ -617,7 +457,7 @@
    "type": "exhibition",
    "title": "Die Sammlung Oskar Reinhart am Römerholz",
    "start": "2026-11-24",
-   "end": "2026-11-28",
+   "end": "2026-12-01",
    "time": null,
    "venue": "roemerholz",
    "url": "https://www.coucoumagazin.ch/de/kalender/69013/Die-Sammlung-Oskar-Reinhart-am-Roemerholz.html",
@@ -627,7 +467,7 @@
    "type": "exhibition",
    "title": "Gastspiel: Die Anfänge der Digitaluhr – Zwölf Sprungziffernuhren aus der Sammlung Alex Kuhn",
    "start": "2026-11-24",
-   "end": "2026-11-29",
+   "end": "2026-12-01",
    "time": null,
    "venue": "uhrenmuseum",
    "url": "https://www.coucoumagazin.ch/de/kalender/1217250/Gastspiel-Die-Anfaenge-der-Digitaluhr-Zwoelf-Sprungziffernuhren-aus-der-Sammlung-Alex-Kuhn.html",
@@ -647,7 +487,7 @@
    "type": "exhibition",
    "title": "Next Relations – Zukunft Gestalten",
    "start": "2026-11-24",
-   "end": "2026-11-29",
+   "end": "2026-12-01",
    "time": null,
    "venue": "gewerbemuseum",
    "url": "https://www.coucoumagazin.ch/de/kalender/1209451/Next-Relations-Zukunft-Gestalten.html",
@@ -665,23 +505,127 @@
   },
   {
    "type": "exhibition",
+   "title": "Rebecca Solari",
+   "start": "2026-11-24",
+   "end": "2026-12-01",
+   "time": null,
+   "venue": "oxyd",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1084797/Rebecca-Solari.html",
+   "ongoing": true
+  },
+  {
+   "type": "exhibition",
+   "title": "Spiegeleien",
+   "start": "2026-11-24",
+   "end": "2026-12-01",
+   "time": null,
+   "venue": "technorama",
+   "url": "https://www.coucoumagazin.ch/de/kalender/28313/Spiegeleien.html",
+   "ongoing": true
+  },
+  {
+   "type": "exhibition",
    "title": "Universum der tickenden Handwerkskunst – die Sammlung Konrad Kellenberger",
    "start": "2026-11-24",
-   "end": "2026-11-29",
+   "end": "2026-12-01",
    "time": null,
    "venue": "uhrenmuseum",
    "url": "https://www.coucoumagazin.ch/de/kalender/683741/Universum-der-tickenden-Handwerkskunst-die-Sammlung-Konrad-Kellenberger.html",
    "ongoing": true
   },
   {
+   "type": "event",
+   "title": "Werkschau 2026",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": null,
+   "venue": "kmw-reinhart",
+   "url": "https://kmw.ch"
+  },
+  {
    "type": "exhibition",
    "title": "Zeit der kleinen Uhren – die Sammlung Oscar Schwank",
    "start": "2026-11-24",
-   "end": "2026-11-29",
+   "end": "2026-12-01",
    "time": null,
    "venue": "uhrenmuseum",
    "url": "https://www.coucoumagazin.ch/de/kalender/683742/Zeit-der-kleinen-Uhren-die-Sammlung-Oscar-Schwank.html",
    "ongoing": true
+  },
+  {
+   "type": "event",
+   "title": "Zu Tisch mit Pieter Claesz",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": null,
+   "venue": "kmw-reinhart",
+   "url": "https://kmw.ch"
+  },
+  {
+   "type": "event",
+   "title": "B.ARBIE in Not",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "09:00",
+   "venue": "other",
+   "url": "https://www.cityquest-games.de",
+   "place": "Stadtkirche"
+  },
+  {
+   "type": "event",
+   "title": "Harry P.Otter und die Zauberprüfung",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "09:00",
+   "venue": "other",
+   "url": "https://www.cityquest-games.de",
+   "place": "Stadtkirche"
+  },
+  {
+   "type": "event",
+   "title": "Kunst Museum – Beim Stadthaus",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "10:00",
+   "venue": "kmw-stadthaus",
+   "url": "https://kmw.ch"
+  },
+  {
+   "type": "event",
+   "title": "Kunst Museum – Reinhart am Stadtgarten",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "10:00",
+   "venue": "kmw-reinhart",
+   "url": "https://kmw.ch"
+  },
+  {
+   "type": "event",
+   "title": "Kunst Museum – Villa Flora",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "10:00",
+   "venue": "kmw-flora",
+   "url": "https://kmw.ch"
+  },
+  {
+   "type": "event",
+   "title": "MeetByChance - Singles treffen «zufällig» Singles",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "10:00",
+   "venue": "other",
+   "url": "https://waslauft.in/winterthur",
+   "place": "Altstadt"
+  },
+  {
+   "type": "event",
+   "title": "Naturmuseum Winterthur",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "10:00",
+   "venue": "naturmuseum",
+   "url": "https://naturmuseum.ch"
   },
   {
    "type": "show",
@@ -702,6 +646,16 @@
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1232994/Queerterthur-Jugendtreff.html",
    "place": "wilsch - queer Winterthur"
+  },
+  {
+   "type": "event",
+   "title": "Queerterthur Jugendtreff",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "17:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1232994/Queerterthur-Jugendtreff.html",
+   "place": "wilsch - queer"
   },
   {
    "type": "show",
@@ -736,6 +690,16 @@
   },
   {
    "type": "event",
+   "title": "Salsa & Bachata Tanzkurse in Winterthur",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "18:00",
+   "venue": "other",
+   "url": "https://waslauft.in/winterthur",
+   "place": "Caribbean Pearl"
+  },
+  {
+   "type": "event",
    "title": "Vortragsstunde – Querflöte",
    "start": "2026-11-24",
    "end": "2026-11-24",
@@ -744,6 +708,16 @@
    "url": "https://www.coucoumagazin.ch/de/kalender/1239968/Vortragsstunde-Querfloete.html",
    "category": "talk",
    "place": "Konservatorium Winterthur"
+  },
+  {
+   "type": "event",
+   "title": "Meditation in Winterthur",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "18:30",
+   "venue": "other",
+   "url": "https://waslauft.in/winterthur",
+   "place": "Yoga Zentrum Ganapati"
   },
   {
    "type": "event",
@@ -767,6 +741,15 @@
   },
   {
    "type": "event",
+   "title": "Offenes Zeichnen",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "18:30",
+   "venue": "naturmuseum",
+   "url": "https://naturmuseum.ch"
+  },
+  {
+   "type": "event",
    "title": "Wie Klingt Eigentlich??",
    "start": "2026-11-24",
    "end": "2026-11-24",
@@ -774,6 +757,16 @@
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1239983/Wie-Klingt-Eigentlich.html",
    "place": "Konservatorium"
+  },
+  {
+   "type": "event",
+   "title": "Eroica",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "19:00",
+   "venue": "other",
+   "url": "https://stadthaus.winterthur.ch",
+   "place": "Stadthaus"
   },
   {
    "type": "show",
@@ -785,6 +778,16 @@
    "url": "https://www.coucoumagazin.ch/de/kalender/1161933/Nusantara-Beat-NL.html",
    "category": "music",
    "place": "Salzhaus"
+  },
+  {
+   "type": "show",
+   "title": "34. Tanzfestival Winterthur",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "time": "19:30",
+   "venue": "theater-am-gleis",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1251022/34-Tanzfestival-Winterthur.html",
+   "category": "dance"
   },
   {
    "type": "show",
@@ -1109,7 +1112,7 @@
    "end": "2026-11-26",
    "time": "18:00",
    "venue": "theater-winterthur",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1250535/Offene-Werkstatt.html",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1250990/Offene-Werkstatt.html",
    "category": "theater"
   },
   {
@@ -1278,7 +1281,7 @@
    "type": "exhibition",
    "title": "Hands-on",
    "start": "2026-11-27",
-   "end": "2026-11-29",
+   "end": "2026-12-01",
    "time": null,
    "venue": "gewerbemuseum",
    "url": "https://www.coucoumagazin.ch/de/kalender/1209452/Hands-on.html",
@@ -1878,7 +1881,7 @@
    "end": "2026-11-28",
    "time": "20:15",
    "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1250267/Congo-Boy.html",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1250711/Congo-Boy.html",
    "category": "film",
    "place": "Kino Cameo"
   },
@@ -1898,7 +1901,7 @@
    "title": "La Boom!",
    "start": "2026-11-28",
    "end": "2026-11-28",
-   "time": "23:30",
+   "time": "23:00",
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1232870/La-Boom.html",
    "category": "party",
@@ -2149,7 +2152,7 @@
    "end": "2026-11-30",
    "time": "18:00",
    "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1250268/Congo-Boy.html",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1250712/Congo-Boy.html",
    "category": "film",
    "place": "Kino Cameo"
   },
@@ -2217,7 +2220,7 @@
    "end": "2026-11-30",
    "time": "20:15",
    "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1250274/Enjoy-Your-Stay.html",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1250720/Enjoy-Your-Stay.html",
    "category": "film",
    "place": "Kino Cameo"
   },
@@ -2231,6 +2234,110 @@
    "url": "https://stadt.winterthur.ch/veranstaltung/die-helvetier-und-ihr-gold"
   },
   {
+   "type": "event",
+   "title": "Queerterthur Jugendtreff",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "17:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1240260/Queerterthur-Jugendtreff.html",
+   "place": "wilsch - queer Winterthur"
+  },
+  {
+   "type": "show",
+   "title": "The Loneliest Man in Town",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "18:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1250717/The-Loneliest-Man-in-Town.html",
+   "category": "film",
+   "place": "Kino Cameo"
+  },
+  {
+   "type": "event",
+   "title": "Mona Hatoum | Führung",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "18:30",
+   "venue": "kmw-stadthaus",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1205451/Mona-Hatoum-Fuehrung.html"
+  },
+  {
+   "type": "show",
+   "title": "L'Avare",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "19:30",
+   "venue": "theater-winterthur",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1158209/LAvare.html",
+   "category": "theater"
+  },
+  {
+   "type": "event",
+   "title": "Literarischer Salon: Dorothea Trottenberg und Felix Münger über das Übersetzen",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "19:30",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1189537/Literarischer-Salon-Dorothea-Trottenberg-und-Felix-Muenger-ueber-das-Uebersetzen.html",
+   "category": "talk",
+   "place": "Coalmine"
+  },
+  {
+   "type": "show",
+   "title": "Rebecca Solari: Il risveglio della gigantessa. Das Erwachen der Riesin. Performance",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "19:30",
+   "venue": "oxyd",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1234131/Rebecca-Solari-Il-risveglio-della-gigantessa-Das-Erwachen-der-Riesin-Performance.html",
+   "category": "music"
+  },
+  {
+   "type": "show",
+   "title": "Theater: Und Gabi War Dagegen",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "19:30",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1236818/Theater-Und-Gabi-War-Dagegen.html",
+   "category": "theater",
+   "place": "Gaswerk"
+  },
+  {
+   "type": "show",
+   "title": "Top Tap 18",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "19:30",
+   "venue": "theater-am-gleis",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1228530/Top-Tap-18.html",
+   "category": "dance"
+  },
+  {
+   "type": "event",
+   "title": "Dichtungsring",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "20:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1214907/Dichtungsring.html",
+   "category": "talk",
+   "place": "Albani"
+  },
+  {
+   "type": "show",
+   "title": "Projektchors «Gospel Voice meets friends»!",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "20:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1188405/Projektchors-Gospel-Voice-meets-friends.html",
+   "category": "music",
+   "place": "Kirche St. Joseph"
+  },
+  {
    "type": "show",
    "title": "Theatersport",
    "start": "2026-12-01",
@@ -2241,6 +2348,28 @@
    "category": "comedy",
    "subtitle": "Die Improvisations-Show",
    "description": "Theatersport ist ein rasanter, origineller Wettkampf mit den Mitteln der Improvisation. Zwei Mannschaften fordern sich gegenseitig in einem Duell und buhlen dabei um die Gunst des Publikums. Alle Szenen entstehen spontan"
+  },
+  {
+   "type": "show",
+   "title": "La strada",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "20:15",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1250776/La-strada.html",
+   "category": "film",
+   "place": "Kino Cameo"
+  },
+  {
+   "type": "show",
+   "title": "La strada / Einführung in die Filmreihe «Power-Couples: Prägende Gespanne aus Regie und Komposition»",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "time": "20:15",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1246441/La-strada-Einfuehrung-in-die-Filmreihe-Power-Couples-Praegende-Gespanne-aus-Regie-und-Komposition.html",
+   "category": "film",
+   "place": "Kino Cameo"
   },
   {
    "type": "event",
@@ -2344,7 +2473,7 @@
    "category": "theater",
    "subtitle": "Die Weihnachts-Dinner-Show",
    "description": "«Stille Kracht» ist das traditionsreiche Weihnachts-Dinner-Spektakel im Casinotheater Winterthur. In diesem Jahr sorgt das Duo OHNE ROLF für frischen Wind auf der Bühne. Als charmantes Gastgeber-Duo führen sie fast aussc",
-   "status": "Ausverkauft"
+   "status": "Letzte Plätze"
   },
   {
    "type": "show",
@@ -4314,7 +4443,8 @@
    "url": "https://www.casinotheater.ch/spielplan/produktion/helga-schneider/",
    "category": "comedy",
    "subtitle": "Ich weiss",
-   "description": "Comedy ganz in Weiss – mit schwarzem Humor und altklugen Weisheiten Helga Schneider teilt noch einmal kräftig aus: Mit ihrer Frauenpower, Stimmgewalt und Bühnenpräsenz bringt sie ihr Publikum in ihrem 6. Soloprogramm wie"
+   "description": "Comedy ganz in Weiss – mit schwarzem Humor und altklugen Weisheiten Helga Schneider teilt noch einmal kräftig aus: Mit ihrer Frauenpower, Stimmgewalt und Bühnenpräsenz bringt sie ihr Publikum in ihrem 6. Soloprogramm wie",
+   "status": "Letzte Plätze"
   },
   {
    "type": "event",
@@ -4400,7 +4530,7 @@
    "category": "comedy",
    "subtitle": "E Basler Läggerli",
    "description": "Die Basler Fasnacht in Winterthur ist längst kein Geheimtipp mehr! Es ist zur Tradition geworden, dass einige Schnitzelbänggler am Freitag vor dem Morgestraich ihren ersten öffentlichen Auftritt in Winterthur absolvieren",
-   "status": "Letzte Plätze"
+   "status": "Ausverkauft"
   },
   {
    "type": "show",
@@ -5223,6 +5353,17 @@
   },
   {
    "type": "show",
+   "title": "SRF Persönlich",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "time": "10:00",
+   "venue": "casinotheater",
+   "url": "https://www.casinotheater.ch/spielplan/produktion/srf-persoenlich/",
+   "category": "comedy",
+   "subtitle": "Live-Radio-Talk"
+  },
+  {
+   "type": "show",
    "title": "ELVIS LEBT!",
    "start": "2027-03-21",
    "end": "2027-03-21",
@@ -5359,6 +5500,17 @@
    "url": "https://www.casinotheater.ch/spielplan/produktion/kabarett-dinner/",
    "subtitle": "Mit Caroline Bungeroth",
    "description": "Ein feines Dinner, kluge Pointen und eine Frau, die garantiert kein Blatt vor den Mund nimmt: Caroline Bungeroth beobachtet den Alltag mit messerscharfem Blick und verwebt ihre Eindrücke zu musikalischen Geschichten. Mit"
+  },
+  {
+   "type": "event",
+   "title": "Kafi / Wernli",
+   "start": "2027-04-01",
+   "end": "2027-04-01",
+   "time": "20:00",
+   "venue": "casinotheater",
+   "url": "https://www.casinotheater.ch/spielplan/produktion/kafi-wernli/",
+   "subtitle": "Unscipted. Ungeschnitten. Fadengrad",
+   "description": "Was tun, wenn der Alltag mehr Fragen stellt als er Antworten liefert? Darüber reden, finden Kafi Freitag und Judith Wernli. Mit «Kafi / Wernli» bringen die Coachin und die Radiomoderatorin ihren Podcast…"
   },
   {
    "type": "show",
@@ -6084,6 +6236,18 @@
    "description": "Theatersport ist ein rasanter, origineller Wettkampf mit den Mitteln der Improvisation. Zwei Mannschaften fordern sich gegenseitig in einem Duell und buhlen dabei um die Gunst des Publikums. Alle Szenen entstehen spontan"
   },
   {
+   "type": "show",
+   "title": "Dominik Muheim",
+   "start": "2027-05-05",
+   "end": "2027-05-05",
+   "time": "20:00",
+   "venue": "casinotheater",
+   "url": "https://www.casinotheater.ch/spielplan/produktion/dominik-muheim/",
+   "category": "comedy",
+   "subtitle": "Taxi",
+   "description": "Bekannt aus dem Bundesordner Der Gewinner des Salzburger Stiers 2024 präsentiert sein bisher persönlichstes Programm. Dominik Muheim nimmt uns mit auf eine rasante Taxifahrt ins Ungewisse. Die wundersame Geschichte einer"
+  },
+  {
    "type": "event",
    "title": "Open day (2nd & 4th Saturday of the month)",
    "start": "2027-05-08",
@@ -6116,6 +6280,18 @@
    "category": "theater",
    "subtitle": "Beziehungsstatus: improvisiert",
    "description": "Die Impro-Show zum Thema Beziehungen & Liebe Seien wir mal ehrlich – in der heutigen Zeit Liebesbeziehungen zu leben, ist einfach kompliziert und konfrontiert uns oft mit herausfordernden Lebensfragen. In dieser…"
+  },
+  {
+   "type": "show",
+   "title": "Abdelkarim",
+   "start": "2027-05-12",
+   "end": "2027-05-12",
+   "time": "20:00",
+   "venue": "casinotheater",
+   "url": "https://www.casinotheater.ch/spielplan/produktion/abdelkarim/",
+   "category": "comedy",
+   "subtitle": "Plan Z – jetzt will er's wissen!",
+   "description": "Muss man Lebensträume, die einfach nicht wahr werden wollen, irgendwann auch mal loslassen? Realistisch betrachtet ja, aber mit sowas wie Realismus hält sich Abdelkarim zum Glück nicht lange auf. Mit seinem neuen…"
   },
   {
    "type": "show",
@@ -6299,6 +6475,31 @@
    "category": "comedy",
    "subtitle": "Die frechste Comedy-Show der Schweiz auf Tour",
    "description": "Nach zahlreichen ausverkauften Shows und auf grossen Wunsch der Social-Media-Community geht «Häsch nid gseit!» jetzt auf Schweiz-Tournee. Das Publikum erwartet eine rasante Frage-Antwort-Comedy-Show, in der die Künstler:"
+  },
+  {
+   "type": "show",
+   "title": "Frölein Da Capo",
+   "start": "2027-05-26",
+   "end": "2027-05-26",
+   "time": "20:00",
+   "venue": "casinotheater",
+   "url": "https://www.casinotheater.ch/spielplan/produktion/froelein-da-capo/",
+   "category": "comedy",
+   "subtitle": "Halbzeit Show",
+   "description": "Wer die Hälfte hinter sich hat, hat die Hälfte vor sich. Frölein Da Capo weiss nicht, wo es endet – aber sie glaubt zu wissen, wo die Mitte ist. In ihrem fünften Soloprogramm…"
+  },
+  {
+   "type": "show",
+   "title": "Fatima Moumouni und Laurin Buser",
+   "start": "2027-05-27",
+   "end": "2027-05-27",
+   "time": "20:00",
+   "venue": "casinotheater",
+   "url": "https://www.casinotheater.ch/spielplan/produktion/fatima-moumouni-und-laurin-buser/",
+   "category": "theater",
+   "subtitle": "COLD – POP UP VERSION",
+   "description": "Fatima Moumouni und Laurin Buser verschmelzen in COLD zu einer Person. Diese begibt sich auf einen wilden Trip. Schlaflos wandelt sie durch Neubauwohnungen und Gletscherseen. Aber wie sich ins Weltgeschehen stürzen, ohne",
+   "status": "Clubangebot"
   },
   {
    "type": "event",
@@ -6561,6 +6762,17 @@
    "description": "Ein Fest für den Gaumen, ein witziger Kriminalfall fürs Gemüt. Krimidinner verbindet genussvolle Küche mit interaktivem Theater. Die Gäste erleben kulinarische Highlights und unterstützen dabei, einen spannenden und unte"
   },
   {
+   "type": "show",
+   "title": "SRF Persönlich",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "time": "10:00",
+   "venue": "casinotheater",
+   "url": "https://www.casinotheater.ch/spielplan/produktion/srf-persoenlich/",
+   "category": "comedy",
+   "subtitle": "Live-Radio-Talk"
+  },
+  {
    "type": "event",
    "title": "Spiele im Bistro 2027",
    "start": "2027-09-21",
@@ -6656,6 +6868,18 @@
    "time": "19:00",
    "venue": "alte-kaserne",
    "url": "https://stadt.winterthur.ch/veranstaltung/spiele-im-bistro-2027-7"
+  },
+  {
+   "type": "show",
+   "title": "Frölein Da Capo",
+   "start": "2027-12-14",
+   "end": "2027-12-14",
+   "time": "20:00",
+   "venue": "casinotheater",
+   "url": "https://www.casinotheater.ch/spielplan/produktion/froelein-da-capo/",
+   "category": "comedy",
+   "subtitle": "Halbzeit Show",
+   "description": "Wer die Hälfte hinter sich hat, hat die Hälfte vor sich. Frölein Da Capo weiss nicht, wo es endet – aber sie glaubt zu wissen, wo die Mitte ist. In ihrem fünften Soloprogramm…"
   }
  ]
 }
