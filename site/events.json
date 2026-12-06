@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:59:19+00:00",
+ "updated": "2026-12-06T14:09:42+00:00",
  "venues": {
   "kmw-stadthaus": {
    "name": "KMW · Beim Stadthaus",
@@ -423,7 +423,7 @@
   {
    "type": "exhibition",
    "title": "Andri Pol – Poliversum",
-   "start": "2026-12-05",
+   "start": "2026-12-06",
    "end": "2026-12-06",
    "time": null,
    "venue": "fotomuseum",
@@ -431,21 +431,20 @@
    "ongoing": true
   },
   {
-   "type": "exhibition",
-   "title": "Ausstellung: Zeitgenössische Kunst von Stelios Stylianou",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
+   "type": "event",
+   "title": "B.ARBIE in Not",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
    "time": null,
    "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1217209/Ausstellung-Zeitgenoessische-Kunst-von-Stelios-Stylianou.html",
-   "place": "Stadtbibliothek",
-   "ongoing": true
+   "url": "https://www.cityquest-games.de",
+   "place": "Winterthur"
   },
   {
    "type": "exhibition",
    "title": "Barbara Kiener «Präambel (Licht für alle)»",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
+   "start": "2026-12-06",
+   "end": "2026-12-13",
    "time": null,
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1253793/Barbara-Kiener-Praeambel-Licht-fuer-alle.html",
@@ -455,8 +454,8 @@
   {
    "type": "exhibition",
    "title": "COALMINE – Ein Kulturbetrieb der Volkart Stiftung",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
+   "start": "2026-12-06",
+   "end": "2026-12-13",
    "time": null,
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1215524/COALMINE-Ein-Kulturbetrieb-der-Volkart-Stiftung.html",
@@ -465,19 +464,9 @@
   },
   {
    "type": "exhibition",
-   "title": "Die Sammlung Oskar Reinhart am Römerholz",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
-   "time": null,
-   "venue": "roemerholz",
-   "url": "https://www.coucoumagazin.ch/de/kalender/69013/Die-Sammlung-Oskar-Reinhart-am-Roemerholz.html",
-   "ongoing": true
-  },
-  {
-   "type": "exhibition",
    "title": "Erinnerungstank Haldengut – Wir zapfen Geschichte!",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
+   "start": "2026-12-06",
+   "end": "2026-12-13",
    "time": null,
    "venue": "museumschaffen",
    "url": "https://www.coucoumagazin.ch/de/kalender/1121975/Erinnerungstank-Haldengut-Wir-zapfen-Geschichte.html",
@@ -486,47 +475,27 @@
   {
    "type": "exhibition",
    "title": "Gastspiel: Die Anfänge der Digitaluhr – Zwölf Sprungziffernuhren aus der Sammlung Alex Kuhn",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
+   "start": "2026-12-06",
+   "end": "2026-12-13",
    "time": null,
    "venue": "uhrenmuseum",
    "url": "https://www.coucoumagazin.ch/de/kalender/1217250/Gastspiel-Die-Anfaenge-der-Digitaluhr-Zwoelf-Sprungziffernuhren-aus-der-Sammlung-Alex-Kuhn.html",
    "ongoing": true
   },
   {
-   "type": "exhibition",
-   "title": "Kaspar Toggenburger - Samson / Ikarus",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
-   "time": null,
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1237000/Kaspar-Toggenburger-Samson-Ikarus.html",
-   "place": "Tinca Books Antiquariat und Galerie",
-   "ongoing": true
-  },
-  {
    "type": "event",
-   "title": "Moderne Reloaded",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
+   "title": "Mona Hatoum",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
    "time": null,
    "venue": "kmw-stadthaus",
    "url": "https://kmw.ch"
   },
   {
-   "type": "event",
-   "title": "Rebecca Solari",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": null,
-   "venue": "oxyd",
-   "url": "https://oxyd.ch"
-  },
-  {
    "type": "exhibition",
    "title": "Spiegeleien",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
+   "start": "2026-12-06",
+   "end": "2026-12-13",
    "time": null,
    "venue": "technorama",
    "url": "https://www.coucoumagazin.ch/de/kalender/28313/Spiegeleien.html",
@@ -535,28 +504,18 @@
   {
    "type": "exhibition",
    "title": "Universum der tickenden Handwerkskunst – die Sammlung Konrad Kellenberger",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
+   "start": "2026-12-06",
+   "end": "2026-12-13",
    "time": null,
    "venue": "uhrenmuseum",
    "url": "https://www.coucoumagazin.ch/de/kalender/683741/Universum-der-tickenden-Handwerkskunst-die-Sammlung-Konrad-Kellenberger.html",
    "ongoing": true
   },
   {
-   "type": "exhibition",
-   "title": "Videoscreening mit pool collective",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": null,
-   "venue": "fotomuseum",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1249396/Videoscreening-mit-pool-collective.html",
-   "ongoing": true
-  },
-  {
    "type": "event",
    "title": "Werkschau 2026",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
    "time": null,
    "venue": "kmw-reinhart",
    "url": "https://kmw.ch"
@@ -564,8 +523,8 @@
   {
    "type": "exhibition",
    "title": "Zeit der kleinen Uhren – die Sammlung Oscar Schwank",
-   "start": "2026-12-05",
-   "end": "2026-12-12",
+   "start": "2026-12-06",
+   "end": "2026-12-13",
    "time": null,
    "venue": "uhrenmuseum",
    "url": "https://www.coucoumagazin.ch/de/kalender/683742/Zeit-der-kleinen-Uhren-die-Sammlung-Oscar-Schwank.html",
@@ -573,356 +532,51 @@
   },
   {
    "type": "event",
-   "title": "Hands-on",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00",
-   "venue": "gewerbemuseum",
-   "url": "https://gewerbemuseum.ch"
-  },
-  {
-   "type": "show",
-   "title": "Kreativ-Atelier in der Sternenzauberei",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1223876/Kreativ-Atelier-in-der-Sternenzauberei.html",
-   "category": "kids",
-   "place": "Sternenzauberei"
-  },
-  {
-   "type": "event",
-   "title": "Kunst Museum – Beim Stadthaus",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00",
-   "venue": "kmw-stadthaus",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "Kunst Museum – Reinhart am Stadtgarten",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00",
+   "title": "Zu Tisch mit Pieter Claesz",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": null,
    "venue": "kmw-reinhart",
    "url": "https://kmw.ch"
   },
   {
    "type": "event",
-   "title": "Kunst Museum – Villa Flora",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00",
-   "venue": "kmw-flora",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "Naturmuseum Winterthur",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00",
-   "venue": "naturmuseum",
-   "url": "https://naturmuseum.ch"
-  },
-  {
-   "type": "event",
-   "title": "Next Relations – Zukunft Gestalten",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00",
-   "venue": "gewerbemuseum",
-   "url": "https://gewerbemuseum.ch"
-  },
-  {
-   "type": "event",
-   "title": "Offenes Atelier in der Sternenzauberei",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1212372/Offenes-Atelier-in-der-Sternenzauberei.html",
-   "place": "Sternenzauberei"
-  },
-  {
-   "type": "show",
-   "title": "Samstagsmatinée mit Duboule - Tavelli - Oester",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "11:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1241365/Samstagsmatinee-mit-Duboule-Tavelli-Oester.html",
-   "category": "music",
-   "place": "Villa Sträuli"
-  },
-  {
-   "type": "event",
-   "title": "Vortrag: «Austern, Zitronen, Hering und Wein – was verrät der gedeckte Tisch?» | Zu Tisch mit Pieter Claesz",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "11:00",
-   "venue": "kmw-stadthaus",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "Numerologie für Anfänger – Dein Geburtsdatum verstehen",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "13:30",
-   "venue": "alte-kaserne",
-   "url": "https://altekaserne.ch"
-  },
-  {
-   "type": "event",
-   "title": "Die rote Zora",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "15:45",
-   "venue": "other",
-   "url": "https://kinocameo.ch",
-   "place": "Kino Cameo"
-  },
-  {
-   "type": "show",
-   "title": "European Outdoor Film Tour 2026/27",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "16:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1237416/European-Outdoor-Film-Tour-2026-27.html",
-   "category": "film",
-   "place": "gate27 – Auditorium"
-  },
-  {
-   "type": "event",
-   "title": "Live in Concert: Bill Miller",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "16:00",
-   "venue": "alte-kaserne",
-   "url": "https://altekaserne.ch/veranstaltung/live-concert-bill-miller",
-   "category": "music"
-  },
-  {
-   "type": "show",
-   "category": "kids",
-   "title": "Das Dschungel­buch",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "17:00",
-   "venue": "theater-winterthur",
-   "url": "https://www.theaterwinterthur.ch/"
-  },
-  {
-   "type": "event",
-   "title": "Adventsfenster *5 Dezember",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "18:00",
-   "venue": "other",
-   "url": "https://gaswerk.ch",
-   "place": "Gaswerk"
-  },
-  {
-   "type": "event",
-   "title": "Der Kirschgarten - nach Anton Tschechow",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "18:00",
-   "venue": "zimmer-theater-ariane",
-   "url": "https://waslauft.in/winterthur",
-   "applaus": true
-  },
-  {
-   "type": "event",
-   "title": "EISBLUMEN - der ungewöhnliche Adventskalender",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "18:00",
-   "venue": "gewerbemuseum",
-   "url": "https://gewerbemuseum.ch"
-  },
-  {
-   "type": "show",
-   "title": "MaryChain: Albumtaufe",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "18:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1253804/MaryChain-Albumtaufe.html",
-   "category": "music",
-   "place": "Stadtchäller"
-  },
-  {
-   "type": "event",
-   "title": "The Loneliest Man in Town",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "18:00",
-   "venue": "other",
-   "url": "https://kinocameo.ch",
-   "place": "Kino Cameo"
-  },
-  {
-   "type": "event",
-   "title": "Kerzenziehen",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "19:00",
-   "venue": "other",
-   "url": "https://kraftfeld.ch",
-   "place": "Kraftfeld"
-  },
-  {
-   "type": "show",
-   "title": "Stille Kracht 2026",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "19:00",
-   "venue": "casinotheater",
-   "url": "https://www.casinotheater.ch/spielplan/produktion/stille-kracht-2026/",
-   "category": "theater",
-   "subtitle": "Die Weihnachts-Dinner-Show",
-   "description": "«Stille Kracht» ist das traditionsreiche Weihnachts-Dinner-Spektakel im Casinotheater Winterthur. In diesem Jahr sorgt das Duo OHNE ROLF für frischen Wind auf der Bühne. Als charmantes Gastgeber-Duo führen sie fast aussc"
-  },
-  {
-   "type": "show",
-   "title": "European Outdoor Film Tour 2026/27",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "19:30",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1237417/European-Outdoor-Film-Tour-2026-27.html",
-   "category": "film",
-   "place": "gate27 – Auditorium"
-  },
-  {
-   "type": "event",
-   "title": "European Outdoor Film Tour 26/27 - EOFT",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "19:30",
-   "venue": "other",
-   "url": "https://stadt.winterthur.ch/veranstaltung/european-outdoor-film-tour-2627-eoft",
-   "category": "film",
-   "place": "Gate 27, Theaterstrasse 27"
-  },
-  {
-   "type": "event",
-   "title": "Afrob & Ferris Mc DE",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "20:00",
-   "venue": "other",
-   "url": "https://salzhaus.ch",
-   "place": "Salzhaus"
-  },
-  {
-   "type": "event",
-   "title": "Lyhre (DE) - Verschoben!",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "20:00",
-   "venue": "other",
-   "url": "https://albani.ch",
-   "place": "Albani"
-  },
-  {
-   "type": "show",
-   "title": "Starbugs Comedy",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "20:00",
-   "venue": "casinotheater",
-   "url": "https://www.casinotheater.ch/spielplan/produktion/starbugs-comedy/",
-   "category": "comedy",
-   "subtitle": "Showtime!",
-   "description": "(FAST) OHNE WORTE #Comedy #UnglaublichLustig Starbugs Comedy tun es schon wieder: Fabian Berger, Wassilis Reigel und Martin Burtscher zünden mit «Showtime!» ein wortloses Feuerwerk der Comedy – inszeniert von Nadja Siege"
-  },
-  {
-   "type": "show",
-   "title": "Theater Buelrain: Einfach die Wahrheit",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "20:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1255108/Theater-Buelrain-Einfach-die-Wahrheit.html",
-   "category": "theater",
-   "place": "Aula der Kantonsschule Büelrain"
-  },
-  {
-   "type": "event",
-   "title": "Histoires parallèles",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "20:15",
-   "venue": "other",
-   "url": "https://kinocameo.ch",
-   "place": "Kino Cameo"
-  },
-  {
-   "type": "event",
-   "title": "Red Tape Redemption (CH) // This Burning Sky (CH) // Tot.Zeit (CH)",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "20:30",
-   "venue": "other",
-   "url": "https://gaswerk.ch",
-   "place": "Gaswerk"
-  },
-  {
-   "type": "show",
-   "title": "Saturday Vinyl Session im Roxy / Gab",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "21:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1253795/Saturday-Vinyl-Session-im-Roxy-Gab.html",
-   "category": "music",
-   "place": "Roxy Vinyl Cafe"
-  },
-  {
-   "type": "event",
-   "title": "BAD INFLUENCE @ MOVE",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "22:30",
-   "venue": "other",
-   "url": "https://waslauft.in/winterthur",
-   "place": "Move Club"
-  },
-  {
-   "type": "event",
-   "title": "Happig, Anton666, Dj Phallus, Pino Dosi, Minus Laurmann, Dms Boyz",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "22:30",
-   "venue": "other",
-   "url": "https://kraftfeld.ch",
-   "place": "Kraftfeld"
-  },
-  {
-   "type": "event",
-   "title": "iLIKE",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "23:00",
-   "venue": "other",
-   "url": "https://albani.ch",
-   "place": "Albani"
-  },
-  {
-   "type": "exhibition",
-   "title": "Rebecca Solari: Finissage und Rundgang",
+   "title": "B.ARBIE in Not",
    "start": "2026-12-06",
    "end": "2026-12-06",
-   "time": null,
-   "venue": "oxyd",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1234132/Rebecca-Solari-Finissage-und-Rundgang.html",
-   "ongoing": true
+   "time": "09:00",
+   "venue": "other",
+   "url": "https://www.cityquest-games.de",
+   "place": "Stadtkirche"
+  },
+  {
+   "type": "event",
+   "title": "Harry P.Otter und die Zauberprüfung",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "09:00",
+   "venue": "other",
+   "url": "https://www.cityquest-games.de",
+   "place": "Stadtkirche"
+  },
+  {
+   "type": "event",
+   "title": "Daytrip to Lausanne & Montreux",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "09:40",
+   "venue": "other",
+   "url": "https://waslauft.in/winterthur",
+   "place": "Tourist Information"
+  },
+  {
+   "type": "event",
+   "title": "Hands-on",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "gewerbemuseum",
+   "url": "https://gewerbemuseum.ch"
   },
   {
    "type": "show",
@@ -945,6 +599,51 @@
    "url": "https://www.coucoumagazin.ch/de/kalender/1223876/Kreativ-Atelier-in-der-Sternenzauberei.html",
    "category": "kids",
    "place": "Sternenzauberei"
+  },
+  {
+   "type": "event",
+   "title": "Kunst Museum – Beim Stadthaus",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "kmw-stadthaus",
+   "url": "https://kmw.ch"
+  },
+  {
+   "type": "event",
+   "title": "Kunst Museum – Reinhart am Stadtgarten",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "kmw-reinhart",
+   "url": "https://kmw.ch"
+  },
+  {
+   "type": "event",
+   "title": "Kunst Museum – Villa Flora",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "kmw-flora",
+   "url": "https://kmw.ch"
+  },
+  {
+   "type": "event",
+   "title": "Naturmuseum Winterthur",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "naturmuseum",
+   "url": "https://naturmuseum.ch"
+  },
+  {
+   "type": "event",
+   "title": "Next Relations – Zukunft Gestalten",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "gewerbemuseum",
+   "url": "https://gewerbemuseum.ch"
   },
   {
    "type": "event",
@@ -978,14 +677,13 @@
    "url": "https://www.theaterwinterthur.ch/"
   },
   {
-   "type": "show",
+   "type": "event",
    "title": "Gabin",
    "start": "2026-12-06",
    "end": "2026-12-06",
    "time": "11:00",
    "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1254237/Gabin.html",
-   "category": "film",
+   "url": "https://kinocameo.ch",
    "place": "Kino Cameo"
   },
   {
@@ -1011,6 +709,15 @@
   },
   {
    "type": "event",
+   "title": "Rebecca Solari: Finissage",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "11:30",
+   "venue": "oxyd",
+   "url": "https://oxyd.ch"
+  },
+  {
+   "type": "event",
    "title": "Künstlerführung zur Ausstellung Andri Pol – Poliversum",
    "start": "2026-12-06",
    "end": "2026-12-06",
@@ -1026,17 +733,16 @@
    "end": "2026-12-06",
    "time": "13:00",
    "venue": "kmw-stadthaus",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1205452/Moderne-Reloaded-Fuehrung.html"
+   "url": "https://kmw.ch"
   },
   {
-   "type": "show",
+   "type": "event",
    "title": "From Inside Out – Die Architektur von Peter Zumthor",
    "start": "2026-12-06",
    "end": "2026-12-06",
    "time": "13:15",
    "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1255112/From-Inside-Out-Die-Architektur-von-Peter-Zumthor.html",
-   "category": "film",
+   "url": "https://kinocameo.ch",
    "place": "Kino Cameo"
   },
   {
@@ -1046,8 +752,17 @@
    "end": "2026-12-06",
    "time": "14:00",
    "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1239781/KinderKerzenziehen.html",
+   "url": "https://kraftfeld.ch",
    "place": "Kraftfeld"
+  },
+  {
+   "type": "event",
+   "title": "Schubert & Brahms",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "14:00",
+   "venue": "roemerholz",
+   "url": "https://www.saiten.ch/kalender/schubert--brahms-178505"
   },
   {
    "type": "event",
@@ -1079,16 +794,13 @@
    "place": "Yogazentrum Ganapati"
   },
   {
-   "type": "show",
-   "category": "theater",
-   "title": "Der Kirschgarten",
+   "type": "event",
+   "title": "Der Kirschgarten - nach Anton Tschechow",
    "start": "2026-12-06",
    "end": "2026-12-06",
    "time": "17:00",
    "venue": "zimmer-theater-ariane",
-   "url": "https://applaus-winterthur.ch/vorstellung/der-kirschgarten-2/",
-   "subtitle": "Nach Anton Tschechow",
-   "description": "Melancholisch-humorvoll wird über den Bau von «Wo-wo-Wohnungen», rechtmässigen Besitz und Biodiversität gestritten.",
+   "url": "https://waslauft.in/winterthur",
    "applaus": true
   },
   {
@@ -1115,6 +827,15 @@
    "description": "«Stille Kracht» ist das traditionsreiche Weihnachts-Dinner-Spektakel im Casinotheater Winterthur. In diesem Jahr sorgt das Duo OHNE ROLF für frischen Wind auf der Bühne. Als charmantes Gastgeber-Duo führen sie fast aussc"
   },
   {
+   "type": "event",
+   "title": "Mülheim Absturz Ruhr",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "17:30",
+   "venue": "theater-winterthur",
+   "url": "https://kellertheater-winterthur.ch"
+  },
+  {
    "type": "show",
    "title": "mülheim absturz ruhr",
    "start": "2026-12-06",
@@ -1127,14 +848,13 @@
    "applaus": true
   },
   {
-   "type": "show",
-   "title": "mülheim absturz ruhr",
+   "type": "event",
+   "title": "EISBLUMEN - der ungewöhnliche Adventskalender",
    "start": "2026-12-06",
    "end": "2026-12-06",
-   "time": "17:30",
-   "venue": "theater-winterthur",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1255762/muelheim-absturz-ruhr.html",
-   "category": "theater"
+   "time": "18:00",
+   "venue": "gewerbemuseum",
+   "url": "https://gewerbemuseum.ch"
   },
   {
    "type": "show",
@@ -1151,13 +871,15 @@
   },
   {
    "type": "show",
-   "title": "Yes/no",
+   "category": "dance",
+   "title": "YES/NO",
    "start": "2026-12-06",
    "end": "2026-12-06",
    "time": "19:00",
    "venue": "theater-am-gleis",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1223418/Yes-no.html",
-   "category": "dance",
+   "url": "https://applaus-winterthur.ch/vorstellung/yes-no/",
+   "subtitle": "Joshua Monten | Tanz",
+   "description": "Eine Annäherung an das Thema «Consent» (Zustimmung, Einvernehmlichkeit) in drei Akten.",
    "applaus": true
   },
   {
@@ -1284,6 +1006,16 @@
    "place": "Kino Cameo"
   },
   {
+   "type": "exhibition",
+   "title": "Die Sammlung Oskar Reinhart am Römerholz",
+   "start": "2026-12-08",
+   "end": "2026-12-12",
+   "time": null,
+   "venue": "roemerholz",
+   "url": "https://www.coucoumagazin.ch/de/kalender/69013/Die-Sammlung-Oskar-Reinhart-am-Roemerholz.html",
+   "ongoing": true
+  },
+  {
    "type": "event",
    "title": "Queerterthur Jugendtreff",
    "start": "2026-12-08",
@@ -1292,6 +1024,17 @@
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1240264/Queerterthur-Jugendtreff.html",
    "place": "wilsch - queer Winterthur"
+  },
+  {
+   "type": "show",
+   "title": "Histoires parallèles",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "time": "17:30",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1255909/Histoires-paralleles.html",
+   "category": "film",
+   "place": "Kino Cameo"
   },
   {
    "type": "event",
@@ -1566,6 +1309,17 @@
   },
   {
    "type": "exhibition",
+   "title": "Kaspar Toggenburger - Samson / Ikarus",
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "time": null,
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1237000/Kaspar-Toggenburger-Samson-Ikarus.html",
+   "place": "Tinca Books Antiquariat und Galerie",
+   "ongoing": true
+  },
+  {
+   "type": "exhibition",
    "title": "Laura Lüssi - Art & Stigma",
    "start": "2026-12-10",
    "end": "2026-12-10",
@@ -1751,6 +1505,17 @@
    "place": "Kino Cameo"
   },
   {
+   "type": "show",
+   "title": "Histoires parallèles",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "time": "12:15",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1255910/Histoires-paralleles.html",
+   "category": "film",
+   "place": "Kino Cameo"
+  },
+  {
    "type": "event",
    "category": null,
    "title": "Theaterführung",
@@ -1778,7 +1543,7 @@
    "end": "2026-12-11",
    "time": "18:00",
    "venue": "alte-kaserne",
-   "url": "https://stadt.winterthur.ch/veranstaltung/fidlerei-0"
+   "url": "https://altekaserne.ch/veranstaltung/fidlerei-0"
   },
   {
    "type": "show",
@@ -2189,7 +1954,7 @@
    "end": "2026-12-12",
    "time": "20:15",
    "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1255578/Minotaur.html",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1255916/Minotaur.html",
    "category": "film",
    "place": "Kino Cameo"
   },
@@ -2249,6 +2014,59 @@
   },
   {
    "type": "show",
+   "title": "Intuitives Malen",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "10:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1207818/Intuitives-Malen.html",
+   "category": "kids",
+   "place": "Sternenzauberei"
+  },
+  {
+   "type": "show",
+   "title": "Kreativ-Atelier in der Sternenzauberei",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "10:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1223876/Kreativ-Atelier-in-der-Sternenzauberei.html",
+   "category": "kids",
+   "place": "Sternenzauberei"
+  },
+  {
+   "type": "event",
+   "title": "Offenes Atelier in der Sternenzauberei",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "10:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1212372/Offenes-Atelier-in-der-Sternenzauberei.html",
+   "place": "Sternenzauberei"
+  },
+  {
+   "type": "show",
+   "title": "Weihnachtszug als Box und Organizer",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "10:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1255550/Weihnachtszug-als-Box-und-Organizer.html",
+   "category": "kids"
+  },
+  {
+   "type": "show",
+   "title": "Buure (Être paysan:ne)",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "11:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1240500/Buure-Etre-paysanne.html",
+   "category": "film",
+   "place": "Kino Cameo"
+  },
+  {
+   "type": "show",
    "category": "kids",
    "title": "Das Dschungel­buch",
    "start": "2026-12-13",
@@ -2259,12 +2077,31 @@
   },
   {
    "type": "event",
+   "title": "Hands-on",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "11:00",
+   "venue": "gewerbemuseum",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1236383/Hands-on.html",
+   "category": "talk"
+  },
+  {
+   "type": "event",
    "title": "Verkaufsausstellung Chante eta'n - Lakota | Cheyenne | Crow: Täglich von 11.00 - 20.00 bis zum 13. Dezember 2026",
    "start": "2026-12-13",
    "end": "2026-12-13",
    "time": "11:00",
    "venue": "alte-kaserne",
    "url": "https://stadt.winterthur.ch/veranstaltung/verkaufsausstellung-chante-etan-lakota-cheyenne-crow-taeglich-von-1100-2000-bis-zum-13-dezember-2026-0"
+  },
+  {
+   "type": "event",
+   "title": "Werkschau 2026 I Führung",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "11:30",
+   "venue": "kmw-stadthaus",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1236686/Werkschau-2026-I-Fuehrung.html"
   },
   {
    "type": "show",
@@ -2280,6 +2117,15 @@
    "status": "Letzte Plätze"
   },
   {
+   "type": "event",
+   "title": "Jutta Koether | Führung",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "13:00",
+   "venue": "kmw-stadthaus",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1188022/Jutta-Koether-Fuehrung.html"
+  },
+  {
    "type": "show",
    "category": "kids",
    "title": "Das Dschungel­buch",
@@ -2288,6 +2134,17 @@
    "time": "15:00",
    "venue": "theater-winterthur",
    "url": "https://www.theaterwinterthur.ch/"
+  },
+  {
+   "type": "show",
+   "title": "Whisky Galore!",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "15:30",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1231086/Whisky-Galore.html",
+   "category": "film",
+   "place": "Kino Nische"
   },
   {
    "type": "show",
@@ -2313,6 +2170,49 @@
   },
   {
    "type": "show",
+   "title": "Chorkonzert: Lux Aurumque",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "16:30",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1253789/Chorkonzert-Lux-Aurumque.html",
+   "category": "music",
+   "place": "Ref. Kirchgemeinde Seen"
+  },
+  {
+   "type": "event",
+   "title": "Ausgebucht: Sofalesung mit Flurina Badel & Ruth Gantert: «Nebelflüchtige»",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "17:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1203667/Ausgebucht-Sofalesung-mit-Flurina-Badel-Ruth-Gantert-Nebelfluechtige.html",
+   "category": "talk",
+   "place": "Sofalesung"
+  },
+  {
+   "type": "show",
+   "title": "Ein Klang zu vier Händen",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "17:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1224345/Ein-Klang-zu-vier-Haenden.html",
+   "category": "music",
+   "place": "Alter Stadthaussaal"
+  },
+  {
+   "type": "event",
+   "title": "Junge Stimmen/jugendkonzertchor – under winter moon",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "17:00",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1239981/Junge-Stimmen-jugendkonzertchor-under-winter-moon.html",
+   "place": "Adventskonzert – under winter moon Rickenbach"
+  },
+  {
+   "type": "show",
    "category": "music",
    "title": "Zwillings-Abenteuer!",
    "start": "2026-12-13",
@@ -2323,6 +2223,39 @@
    "subtitle": "Ein vielseitiges Erzähl-Konzert mit Hans und Kees Adolfsen",
    "description": "Zwei Vollblutmusiker erzählen und spielen sich quer durch ihre identischen genetischen und musikalischen Wurzeln.",
    "applaus": true
+  },
+  {
+   "type": "show",
+   "title": "Best-of Int. Kurzfilmtage Winterthur 2026",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "18:30",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1244253/Best-of-Int-Kurzfilmtage-Winterthur-2026.html",
+   "category": "film",
+   "place": "Kino Cameo"
+  },
+  {
+   "type": "show",
+   "title": "BabsGinger - Trust the Darkness",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "19:30",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1253351/BabsGinger-Trust-the-Darkness.html",
+   "category": "music",
+   "place": "Esse Musicbar"
+  },
+  {
+   "type": "show",
+   "title": "Willi Schmid – Master of Cheese",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "19:30",
+   "venue": "other",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1231089/Willi-Schmid-Master-of-Cheese.html",
+   "category": "film",
+   "place": "Kino Nische"
   },
   {
    "type": "show",
