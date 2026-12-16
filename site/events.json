@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:54:38+00:00",
+ "updated": "2026-12-16T15:46:07+00:00",
  "venues": {
   "kmw-stadthaus": {
    "name": "KMW · Beim Stadthaus",
@@ -414,7 +414,7 @@
   {
    "type": "exhibition",
    "title": "Barbara Kiener «Präambel (Licht für alle)»",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2026-12-23",
    "time": null,
    "venue": "other",
@@ -425,85 +425,13 @@
   {
    "type": "exhibition",
    "title": "COALMINE – Ein Kulturbetrieb der Volkart Stiftung",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2026-12-23",
    "time": null,
    "venue": "other",
    "url": "https://www.coucoumagazin.ch/de/kalender/1215524/COALMINE-Ein-Kulturbetrieb-der-Volkart-Stiftung.html",
    "place": "Coalmine",
    "ongoing": true
-  },
-  {
-   "type": "exhibition",
-   "title": "Die Sammlung Oskar Reinhart am Römerholz",
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "time": null,
-   "venue": "roemerholz",
-   "url": "https://www.coucoumagazin.ch/de/kalender/69013/Die-Sammlung-Oskar-Reinhart-am-Roemerholz.html",
-   "ongoing": true
-  },
-  {
-   "type": "exhibition",
-   "title": "Gastspiel: Die Anfänge der Digitaluhr – Zwölf Sprungziffernuhren aus der Sammlung Alex Kuhn",
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "time": null,
-   "venue": "uhrenmuseum",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1217250/Gastspiel-Die-Anfaenge-der-Digitaluhr-Zwoelf-Sprungziffernuhren-aus-der-Sammlung-Alex-Kuhn.html",
-   "ongoing": true
-  },
-  {
-   "type": "exhibition",
-   "title": "Spiegeleien",
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "time": null,
-   "venue": "technorama",
-   "url": "https://www.coucoumagazin.ch/de/kalender/28313/Spiegeleien.html",
-   "ongoing": true
-  },
-  {
-   "type": "exhibition",
-   "title": "Universum der tickenden Handwerkskunst – die Sammlung Konrad Kellenberger",
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "time": null,
-   "venue": "uhrenmuseum",
-   "url": "https://www.coucoumagazin.ch/de/kalender/683741/Universum-der-tickenden-Handwerkskunst-die-Sammlung-Konrad-Kellenberger.html",
-   "ongoing": true
-  },
-  {
-   "type": "exhibition",
-   "title": "Zeit der kleinen Uhren – die Sammlung Oscar Schwank",
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "time": null,
-   "venue": "uhrenmuseum",
-   "url": "https://www.coucoumagazin.ch/de/kalender/683742/Zeit-der-kleinen-Uhren-die-Sammlung-Oscar-Schwank.html",
-   "ongoing": true
-  },
-  {
-   "type": "show",
-   "title": "Christmas Filmabend",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "time": "19:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1250702/Christmas-Filmabend.html",
-   "category": "film",
-   "place": "Campo Winterthur"
-  },
-  {
-   "type": "show",
-   "title": "Projektchors «Gospel Voice meets friends»!",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "time": "20:00",
-   "venue": "other",
-   "url": "https://www.coucoumagazin.ch/de/kalender/1188405/Projektchors-Gospel-Voice-meets-friends.html",
-   "category": "music",
-   "place": "Kirche St. Joseph"
   },
   {
    "type": "event",
@@ -573,7 +501,37 @@
    "time": null,
    "venue": "other",
    "url": "https://www.cityquest-games.de",
+   "place": "Grüntal"
+  },
+  {
+   "type": "event",
+   "title": "Die Adventagenten lösen den Fall",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": null,
+   "venue": "other",
+   "url": "https://www.cityquest-games.de",
    "place": "Rathauspassage"
+  },
+  {
+   "type": "event",
+   "title": "Die Adventagenten lösen den Fall",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": null,
+   "venue": "other",
+   "url": "https://www.cityquest-games.de",
+   "place": "Wässerwiesenstrasse 71"
+  },
+  {
+   "type": "exhibition",
+   "title": "Die Sammlung Oskar Reinhart am Römerholz",
+   "start": "2026-12-16",
+   "end": "2026-12-23",
+   "time": null,
+   "venue": "roemerholz",
+   "url": "https://www.coucoumagazin.ch/de/kalender/69013/Die-Sammlung-Oskar-Reinhart-am-Roemerholz.html",
+   "ongoing": true
   },
   {
    "type": "exhibition",
@@ -586,40 +544,44 @@
    "ongoing": true
   },
   {
-   "type": "event",
-   "title": "Moderne Reloaded",
+   "type": "exhibition",
+   "title": "Gastspiel: Die Anfänge der Digitaluhr – Zwölf Sprungziffernuhren aus der Sammlung Alex Kuhn",
    "start": "2026-12-16",
-   "end": "2026-12-16",
+   "end": "2026-12-23",
    "time": null,
-   "venue": "kmw-stadthaus",
-   "url": "https://kmw.ch"
+   "venue": "uhrenmuseum",
+   "url": "https://www.coucoumagazin.ch/de/kalender/1217250/Gastspiel-Die-Anfaenge-der-Digitaluhr-Zwoelf-Sprungziffernuhren-aus-der-Sammlung-Alex-Kuhn.html",
+   "ongoing": true
   },
   {
-   "type": "event",
-   "title": "Mona Hatoum",
+   "type": "exhibition",
+   "title": "Spiegeleien",
    "start": "2026-12-16",
-   "end": "2026-12-16",
+   "end": "2026-12-23",
    "time": null,
-   "venue": "kmw-stadthaus",
-   "url": "https://kmw.ch"
+   "venue": "technorama",
+   "url": "https://www.coucoumagazin.ch/de/kalender/28313/Spiegeleien.html",
+   "ongoing": true
   },
   {
-   "type": "event",
-   "title": "Werkschau 2026",
+   "type": "exhibition",
+   "title": "Universum der tickenden Handwerkskunst – die Sammlung Konrad Kellenberger",
    "start": "2026-12-16",
-   "end": "2026-12-16",
+   "end": "2026-12-23",
    "time": null,
-   "venue": "kmw-reinhart",
-   "url": "https://kmw.ch"
+   "venue": "uhrenmuseum",
+   "url": "https://www.coucoumagazin.ch/de/kalender/683741/Universum-der-tickenden-Handwerkskunst-die-Sammlung-Konrad-Kellenberger.html",
+   "ongoing": true
   },
   {
-   "type": "event",
-   "title": "Zu Tisch mit Pieter Claesz",
+   "type": "exhibition",
+   "title": "Zeit der kleinen Uhren – die Sammlung Oscar Schwank",
    "start": "2026-12-16",
-   "end": "2026-12-16",
+   "end": "2026-12-23",
    "time": null,
-   "venue": "kmw-reinhart",
-   "url": "https://kmw.ch"
+   "venue": "uhrenmuseum",
+   "url": "https://www.coucoumagazin.ch/de/kalender/683742/Zeit-der-kleinen-Uhren-die-Sammlung-Oscar-Schwank.html",
+   "ongoing": true
   },
   {
    "type": "event",
@@ -643,16 +605,6 @@
   },
   {
    "type": "event",
-   "title": "COALMINE – Ein Kulturbetrieb der Volkart Stiftung",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "time": "09:00",
-   "venue": "other",
-   "url": "https://coalmine.ch",
-   "place": "Coalmine"
-  },
-  {
-   "type": "event",
    "title": "ElKi Circus mit Lara Schawalder",
    "start": "2026-12-16",
    "end": "2026-12-16",
@@ -670,42 +622,6 @@
    "venue": "other",
    "url": "https://www.cityquest-games.de",
    "place": "Stadtkirche"
-  },
-  {
-   "type": "event",
-   "title": "Kunst Museum – Beim Stadthaus",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "time": "10:00",
-   "venue": "kmw-stadthaus",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "Kunst Museum – Reinhart am Stadtgarten",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "time": "10:00",
-   "venue": "kmw-reinhart",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "Kunst Museum – Villa Flora",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "time": "10:00",
-   "venue": "kmw-flora",
-   "url": "https://kmw.ch"
-  },
-  {
-   "type": "event",
-   "title": "Naturmuseum Winterthur",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "time": "10:00",
-   "venue": "naturmuseum",
-   "url": "https://naturmuseum.ch"
   },
   {
    "type": "event",
@@ -740,13 +656,32 @@
   },
   {
    "type": "event",
-   "title": "Born To Fake mit Workshop",
+   "title": "Kids & Teens Show / Workshop",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": "16:00",
+   "venue": "theater-am-gleis",
+   "url": "https://www.theater-am-gleis.ch"
+  },
+  {
+   "type": "event",
+   "title": "Klingende Adventsfenster",
    "start": "2026-12-16",
    "end": "2026-12-16",
    "time": "17:00",
    "venue": "other",
-   "url": "https://coalmine.ch",
-   "place": "Coalmine"
+   "url": "https://www.konservatorium.ch",
+   "place": "Konservatorium"
+  },
+  {
+   "type": "event",
+   "title": "MeetByChance.ch - «zufällig» Singles begegnen",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": "17:00",
+   "venue": "other",
+   "url": "https://www.meetbychance.ch/",
+   "place": "Altstadt"
   },
   {
    "type": "event",
@@ -756,6 +691,16 @@
    "time": "18:00",
    "venue": "gewerbemuseum",
    "url": "https://gewerbemuseum.ch"
+  },
+  {
+   "type": "event",
+   "title": "Salsa & Bachata Tanzkurse in Winterthur",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": "18:00",
+   "venue": "other",
+   "url": "https://waslauft.in/winterthur",
+   "place": "Caribbean Pearl"
   },
   {
    "type": "event",
@@ -786,16 +731,6 @@
    "venue": "technorama",
    "url": "https://www.coucoumagazin.ch/de/kalender/1237421/Xmas-Special-Sciene-meets-Magic-Besinnlich-anders.html",
    "category": "theater"
-  },
-  {
-   "type": "event",
-   "title": "BORN TO FAKE mit Rahmenprogramm",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "time": "19:00",
-   "venue": "other",
-   "url": "https://coalmine.ch",
-   "place": "Coalmine"
   },
   {
    "type": "event",
@@ -1132,8 +1067,7 @@
    "url": "https://www.casinotheater.ch/spielplan/produktion/stille-kracht-2026/",
    "category": "theater",
    "subtitle": "Die Weihnachts-Dinner-Show",
-   "description": "«Stille Kracht» ist das traditionsreiche Weihnachts-Dinner-Spektakel im Casinotheater Winterthur. In diesem Jahr sorgt das Duo OHNE ROLF für frischen Wind auf der Bühne. Als charmantes Gastgeber-Duo führen sie fast aussc",
-   "status": "Ausverkauft"
+   "description": "«Stille Kracht» ist das traditionsreiche Weihnachts-Dinner-Spektakel im Casinotheater Winterthur. In diesem Jahr sorgt das Duo OHNE ROLF für frischen Wind auf der Bühne. Als charmantes Gastgeber-Duo führen sie fast aussc"
   },
   {
    "type": "event",
@@ -4717,7 +4651,8 @@
    "url": "https://www.casinotheater.ch/spielplan/produktion/schellen-ursli/",
    "category": "kids",
    "subtitle": "Ein Musical für Klein und Gross",
-   "description": "«Hoch oben in den Bergen, weit von hier, da wohnt ein Büblein so wie ihr.» Mit diesen zauberhaften Worten beginnt der Schweizer Kinderbuch-Klassiker von Selina Chönz und Alois Carigiet. Jetzt erobert «Schellen-Ursli»…"
+   "description": "«Hoch oben in den Bergen, weit von hier, da wohnt ein Büblein so wie ihr.» Mit diesen zauberhaften Worten beginnt der Schweizer Kinderbuch-Klassiker von Selina Chönz und Alois Carigiet. Jetzt erobert «Schellen-Ursli»…",
+   "status": "Letzte Plätze"
   },
   {
    "type": "event",
